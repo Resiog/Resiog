@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160" role="img" aria-label="Dos personas se encuentran por proximidad">
+  <rect x="16" width="176" height="160" rx="26" fill="#0b2932"/>
+  <g stroke="#52eac7" fill="none">
+    <circle cx="87" cy="90" r="63" opacity=".18"/><circle cx="87" cy="90" r="46" opacity=".45"/>
+    <circle cx="87" cy="90" r="29" opacity=".85"/><circle cx="129" cy="64" r="31" opacity=".55"/>
+    <circle cx="129" cy="64" r="47" opacity=".25"/>
+    <path d="M87 90 129 64" stroke-width="2" stroke-dasharray="3 4"/>
+  </g>
+  <circle cx="87" cy="90" r="10" fill="#6ff9d8"/><circle cx="129" cy="64" r="9" fill="#fff"/>
+  <path d="M48 33q11 0 11 -11 0 11 11 11-11 0-11 11 0-11-11-11" fill="#b3ffea"/>
+</svg>

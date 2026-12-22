@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160" role="img" aria-label="Salida y meta de VOID. El camino entre ellas es invisible.">
+  <defs>
+    <radialGradient id="pulse"><stop stop-color="#fff"/><stop offset=".18" stop-color="#cbcafa" stop-opacity=".5"/><stop offset="1" stop-color="#68629e" stop-opacity="0"/></radialGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) { .pulse {animation: breathe 3s ease-in-out infinite} }
+      @keyframes breathe {50% {opacity:.48}}
+    </style>
+  </defs>
+  <rect x="16" width="176" height="160" rx="26" fill="#05050a"/>
+  <path d="M42 115h19v19H42zM147 26h19v19h-19z" fill="#fff"/>
+  <g class="pulse">
+    <circle cx="104" cy="80" r="42" fill="url(#pulse)"/>
+    <g fill="none" stroke="#cbcafa" stroke-linecap="round" stroke-width="2">
+      <path d="M89 69q-8 11 0 22m30-22q8 11 0 22" opacity=".85"/>
+      <path d="M82 64q-11 16 0 32m44-32q11 16 0 32" opacity=".5"/>
+    </g>
+  </g>
+</svg>

@@ -1,35 +1,29 @@
-# ¡Hola! Bienvenido a mi muro. Soy Sergio Medina y actualmente estoy enfocado en desarrollar una carrera como **desarrollador de aplicaciones móviles**, especialmente en Android (Kotlin, Jetpack Compose, Firebase). También me apasiona el desarrollo de videojuegos, y complemento mi formación con conocimientos de backend en Java y Spring Boot.
+![Sergio Medina · Android y videojuegos](./assets/horizonte.svg)
 
-Te cuento un poco más:
+Empecé en el mundo del Derecho. Cada vez que probaba una app que me sorprendía, me preguntaba **«¿cómo funcionará esto por dentro?»** Un día empecé a programar para averiguarlo.
 
-Aunque empecé mi trayectoria en el mundo del Derecho, pronto descubrí que mi verdadera pasión estaba en la tecnología. Desde joven me fascinaban las nuevas herramientas, apps y dispositivos que iban surgiendo, y sobre todo me preguntaba: “¿cómo funcionará esto por dentro?”.
+Ahora desarrollo apps y juegos para Android. Mis dos proyectos tienen algo en común. En uno importa lo cerca que estás de otra persona. En el otro, lo cerca que está tu dedo del borde.
 
-Esa curiosidad me llevó a reinventarme y lanzarme a la programación, primero por afición y después como nuevo camino profesional. Ahora disfruto creando **apps útiles y originales**, aprendiendo a diario, resolviendo retos técnicos y desarrollando proyectos personales con los que sigo creciendo.
+## Lo que estoy creando
 
-Podría decirse —o así me gusta verlo— que he llegado a orillas de un vasto océano, y aunque el agua esté fría, me estoy metiendo poco a poco para nadar en él 🌊.
+<img align="right" width="106" alt="Dos señales de proximidad que se encuentran" src="./assets/proximidad.svg" />
 
-## ✨Level 1✨: _En progreso_
-Construir barca, remos y procurar que flote 🚣.
+### [Heyhop](https://heyhop.app/) · Android
 
-> [!TIP]
-> ##### Objetivo: Entrar en empresa tecnológica como desarrollador Android (¡y mantenerme!)
+Llegas a un evento y no conoces a nadie. ¿Con quién te gustaría hablar? Creé **Heyhop** para descubrir quién está cerca, compartir lo que está pasando y abrir un chat cuando el interés es mutuo.
 
----
+[Conoce Heyhop ↗](https://heyhop.app/) &nbsp; · &nbsp; [Prueba abierta en Google Play ↗](https://play.google.com/store/apps/details?id=com.heyhop.app)
 
-## ✨Level 2✨:  
-Pescar peces pequeños 🎣 y destilar algo de agua 💧.
+<img align="right" width="106" alt="Dos cuadrados y un pulso de luz sobre el fondo negro de VOID" src="./assets/void.svg" />
 
-> [!TIP]
-> ##### Objetivo: Empezar desarrollo de videojuegos personales en paralelo al desarrollo Android.
+### VOID · En desarrollo
 
----
+**¿Puedes seguir un camino que no ves?** En mi juego para Android, deslizas el dedo entre dos cuadrados. Cuando te acercas al borde, el teléfono vibra y la música cambia. Con esas pistas tienes que encontrar el siguiente giro.
 
-## ✨Level 3✨:  
-Mejorar la barca ⛵ y saludar a otros navegantes 🙋.
-
-> [!IMPORTANT]
-> ##### Descripción y niveles posteriores no desbloqueados, todavía.
+`Unity` `C#` &nbsp; Diez niveles · Español, inglés y japonés
 
 ---
 
-> 💬 **Estoy abierto a colaborar en proyectos open source, ideas innovadoras o startups en fase temprana. ¡Conectemos!**
+**Con qué trabajo** &nbsp; `Kotlin` `Jetpack Compose` `Firebase` `Java` `Spring Boot` `Unity` `C#`
+
+¿Te interesa hablar de Android, de videojuegos o de alguno de estos proyectos? [Hablemos en LinkedIn ↗](https://www.linkedin.com/in/sergiomedinademera)

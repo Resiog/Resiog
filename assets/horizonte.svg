@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="288" viewBox="0 0 1120 288" role="img" aria-labelledby="title desc">
+  <title id="title">Sergio Medina · Android y videojuegos</title>
+  <desc id="desc">Una barca de papel cruza un mar de ondas. En el cielo, dos puntos cercanos y un camino que se desvanece entre dos cuadrados.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#081527"/><stop offset=".55" stop-color="#11253f"/><stop offset="1" stop-color="#211c44"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#42d7d0" stop-opacity=".36"/><stop offset="1" stop-color="#42d7d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#49d6ca"/><stop offset=".48" stop-color="#91ebea"/><stop offset="1" stop-color="#a699ff"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#e7fff8"/><stop offset=".38" stop-color="#e7fff8" stop-opacity="0"/>
+      <stop offset=".64" stop-color="#e7fff8" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1120" height="288" rx="22"/></clipPath>
+    <path id="spark" d="M0 -7 Q.7 -.7 7 0 Q.7 .7 0 7 Q-.7 .7 -7 0 Q-.7 -.7 0 -7" fill="#d9fff8"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .boat {animation: bob 6s ease-in-out infinite}
+        .echo {animation: pulse 5s ease-in-out infinite}
+        .route {animation: sail 12s linear infinite}
+      }
+      @keyframes bob {50% {transform:translateY(-5px)}}
+      @keyframes pulse {0%,100% {opacity:.48} 50% {opacity:1}}
+      @keyframes sail {to {stroke-dashoffset:-56}}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1120v288H0z"/>
+    <ellipse cx="798" cy="210" rx="306" ry="215" fill="url(#aura)"/>
+    <g fill="#c7e9ff">
+      <circle cx="546" cy="63" r="1" opacity="0.45"/>
+      <circle cx="575" cy="161" r="1.7" opacity="0.78"/>
+      <circle cx="636" cy="29" r="1.2" opacity="0.28"/>
+      <circle cx="677" cy="159" r="1" opacity="0.66"/>
+      <circle cx="707" cy="61" r="1.7" opacity="0.45"/>
+      <circle cx="738" cy="110" r="1.2" opacity="0.78"/>
+      <circle cx="789" cy="37" r="1" opacity="0.28"/>
+      <circle cx="833" cy="78" r="1.7" opacity="0.66"/>
+      <circle cx="910" cy="43" r="1.2" opacity="0.45"/>
+      <circle cx="957" cy="103" r="1" opacity="0.78"/>
+      <circle cx="998" cy="145" r="1.7" opacity="0.28"/>
+      <circle cx="1018" cy="32" r="1.2" opacity="0.66"/>
+      <circle cx="1097" cy="127" r="1" opacity="0.45"/>
+      <circle cx="1085" cy="76" r="1.7" opacity="0.78"/>
+      <circle cx="67" cy="42" r="1.2" opacity="0.28"/>
+      <circle cx="426" cy="61" r="1" opacity="0.66"/>
+      <circle cx="490" cy="33" r="1.7" opacity="0.45"/>
+      <circle cx="533" cy="197" r="1.2" opacity="0.78"/>
+      <circle cx="600" cy="207" r="1" opacity="0.28"/>
+      <circle cx="916" cy="169" r="1.7" opacity="0.66"/>
+      <circle cx="1039" cy="173" r="1.2" opacity="0.45"/>
+    </g>
+    <use href="#spark" x="577" y="106"/><use href="#spark" x="756" y="54"/>
+    <use href="#spark" x="938" y="80"/><use href="#spark" x="1067" y="151"/>
+    <g fill="none" stroke="#73f5df" class="echo">
+      <circle cx="650" cy="100" r="52" opacity=".18"/><circle cx="650" cy="100" r="33" opacity=".45"/>
+      <circle cx="650" cy="100" r="15" opacity=".82"/><circle cx="686" cy="92" r="21" opacity=".47"/>
+      <circle cx="650" cy="100" r="5" fill="#86ffdf"/><circle cx="686" cy="92" r="4" fill="#f3ffff"/>
+    </g>
+    <g fill="none" stroke-width="2.4" stroke-linecap="round">
+      <path class="route" d="M904 138 C949 138 958 30 1006 74 S1031 99 1051 56" stroke="url(#trace)" stroke-dasharray="1 7"/>
+    </g>
+    <path fill="#fff" d="M897 131h14v14h-14zM1044 49h14v14h-14z"/>
+    <g fill="none" stroke="url(#ink)">
+      <path opacity="0.12" d="M-20 233 C191 188 329 286 521 228 S746 253 908 205 S1126 203 1184 165"/>
+      <path opacity="0.15" d="M-20 238 C191 194 329 288 521 234 S746 255 908 211 S1126 206 1184 169"/>
+      <path opacity="0.17" d="M-20 243 C191 200 329 290 521 240 S746 257 908 217 S1126 209 1184 173"/>
+      <path opacity="0.20" d="M-20 248 C191 206 329 292 521 246 S746 259 908 223 S1126 212 1184 177"/>
+      <path opacity="0.22" d="M-20 253 C191 212 329 294 521 252 S746 261 908 229 S1126 215 1184 181"/>
+      <path opacity="0.25" d="M-20 258 C191 218 329 296 521 258 S746 263 908 235 S1126 218 1184 185"/>
+      <path opacity="0.28" d="M-20 263 C191 224 329 298 521 264 S746 265 908 241 S1126 221 1184 189"/>
+      <path opacity="0.30" d="M-20 268 C191 230 329 300 521 270 S746 267 908 247 S1126 224 1184 193"/>
+      <path opacity="0.33" d="M-20 273 C191 236 329 302 521 276 S746 269 908 253 S1126 227 1184 197"/>
+      <path opacity="0.35" d="M-20 278 C191 242 329 304 521 282 S746 271 908 259 S1126 230 1184 201"/>
+      <path opacity="0.38" d="M-20 283 C191 248 329 306 521 288 S746 273 908 265 S1126 233 1184 205"/>
+      <path opacity="0.41" d="M-20 288 C191 254 329 308 521 294 S746 275 908 271 S1126 236 1184 209"/>
+      <path opacity="0.43" d="M-20 293 C191 260 329 310 521 300 S746 277 908 277 S1126 239 1184 213"/>
+      <path opacity="0.46" d="M-20 298 C191 266 329 312 521 306 S746 279 908 283 S1126 242 1184 217"/>
+      <path opacity="0.48" d="M-20 303 C191 272 329 314 521 312 S746 281 908 289 S1126 245 1184 221"/>
+      <path opacity="0.51" d="M-20 308 C191 278 329 316 521 318 S746 283 908 295 S1126 248 1184 225"/>
+    </g>
+    <g class="boat">
+      <path d="M691 160 778 178 827 96 843 174 910 145 853 212 746 212Z" fill="#dbfff8"/>
+      <path d="M746 212 827 96 805 187Z" fill="#a5f4e3"/>
+      <path d="m827 96 16 78-38 13Z" fill="#5698b2"/>
+      <path d="m691 160 114 27-59 25Z" fill="#66cdca"/>
+      <path d="M746 212 910 145 853 212Z" fill="#effffc"/>
+      <path d="m746 212 59-25 48 25Z" fill="#b2eced"/>
+    </g>
+    <path d="M0 262 C248 310 415 199 617 234 Q770 257 916 210 T1150 236 V300 H0Z" fill="#091a32" opacity=".78"/>
+    <g fill="none" stroke="url(#ink)" stroke-linecap="round">
+      <path d="M-8 262 C248 310 415 199 617 234 Q770 257 916 210 T1150 236" opacity=".76" stroke-width="2"/>
+      <path d="M-8 280 C248 328 415 213 617 248 Q770 272 916 224 T1150 250" opacity=".36"/>
+      <path d="M-8 294 C248 342 415 227 617 262 Q770 286 916 238 T1150 264" opacity=".18"/>
+      <path d="M725 218h139m-111 6h59m10 0h16m-62 6h33" stroke-width="2.5"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="54" y="139" font-size="66" letter-spacing="-2.6" font-weight="700" fill="#f5fbff">Sergio Medina</text>
+      <text x="58" y="184" font-size="26" font-weight="500" letter-spacing=".4" fill="#9cf2df">Android y videojuegos</text>
+    </g>
+  </g>
+</svg>
