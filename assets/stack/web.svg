@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="216" viewBox="0 0 198 108" role="img" aria-label="React, TypeScript">
+<rect x=".5" y=".5" width="197" height="107" rx="12" fill="#f6f8fc" stroke="#dce3ee"/>
+<g transform="translate(76 33)" fill="none" stroke="#0684ae" stroke-width="1.7"><ellipse rx="18" ry="7"/><ellipse rx="18" ry="7" transform="rotate(60)"/><ellipse rx="18" ry="7" transform="rotate(-60)"/><circle r="3.3" fill="#0684ae" stroke="none"/></g>
+<rect x="106" y="17" width="32" height="32" rx="3" fill="#3178c6"/><text x="135" y="46" text-anchor="end" font-family="Arial,sans-serif" font-weight="bold" fill="#fff" font-size="18">TS</text>
+<g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" fill="#172334">
+<text x="99" y="72" font-size="15" font-weight="650">React</text>
+<text x="99" y="92" font-size="13" fill="#42516b">TypeScript</text>
+</g></svg>

@@ -4,7 +4,7 @@
 
 I started out in law. Whenever an app surprised me, I’d wonder **“How does that work under the hood?”** One day I started coding to find out.
 
-Today I build Android apps and games. Both of my projects play with distance. In one, what matters is how close you are to another person. In the other, it’s how close your finger is to the edge.
+Today I build apps and games. Heyhop helps you meet people nearby. In VOID, touch and sound guide you along an invisible path. Nadir brings me back to that first question and gives you a way to explore it by writing your own code.
 
 ## What I’m building
 
@@ -13,6 +13,14 @@ Today I build Android apps and games. Both of my projects play with distance. In
 **You’re at an event and you don’t know anyone yet. Who would you like to meet?** I built Heyhop to help you discover people nearby and find out what you have in common. If you’re both interested, you can start a chat.
 
 [Screenshots](https://github.com/Resiog/heyhop-app) &nbsp; · &nbsp; [Website](https://heyhop.app/) &nbsp; · &nbsp; [Google Play ↗](https://play.google.com/store/apps/details?id=com.heyhop.app)
+
+[![Nadir · A rover follows Python instructions and jumps two crevasses on its way to the station.](./assets/nadir.svg)](https://github.com/Resiog/Nadir/blob/main/README.en.md)
+
+**How would you cross a glacier with five turns of sunlight?** In Nadir, you program a rover in Python. You decide when to charge its battery, jump a crevasse or take a photo. You can also start in the classroom and work your way up to fixing bugs with Git and pytest in a simulated workplace.
+
+Course in Spanish · 120 lessons · 630 activities · 15 projects · 30 assignments
+
+[View source](https://github.com/Resiog/Nadir/tree/main) &nbsp; · &nbsp; [Install on Windows x64](https://github.com/Resiog/Nadir/blob/main/README.en.md#install-on-windows)
 
 ![VOID · In development. A point of light travels between two squares and pulses near the edge.](./assets/void-en.svg)
 
@@ -23,10 +31,11 @@ Today I build Android apps and games. Both of my projects play with distance. In
 ## Tools I use
 
 <p align="center">
-  <img src="./assets/stack/android.svg" width="198" alt="Android, Kotlin, Jetpack Compose, Firebase" />
-  <img src="./assets/stack/unity.svg" width="198" alt="Unity, C#" />
-  <img src="./assets/stack/backend.svg" width="198" alt="Java, Spring Boot, SQL" />
-  <img src="./assets/stack/tools.svg" width="198" alt="Git, GitHub, Android Studio" />
+  <img src="./assets/stack/android.svg" width="158" alt="Android, Kotlin, Jetpack Compose, Firebase" />
+  <img src="./assets/stack/unity.svg" width="158" alt="Unity, C#" />
+  <img src="./assets/stack/web.svg" width="158" alt="React, TypeScript" />
+  <img src="./assets/stack/backend.svg" width="158" alt="Java, Spring Boot, Python, SQL" />
+  <img src="./assets/stack/tools.svg" width="158" alt="Git, GitHub, Android Studio" />
 </p>
 
-Want to talk about Android, games or either of these projects? [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/sergiomedinademera)
+Want to talk about Android, games or any of these projects? [Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/sergiomedinademera)
