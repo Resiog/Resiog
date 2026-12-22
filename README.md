@@ -1,6 +1,6 @@
 ![Sergio Medina · Android y videojuegos](./assets/horizonte.svg)
 
-<p align="right"><strong>Español</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/Resiog/blob/main/README.en.md">English</a></p>
+<p align="right"><strong>Español</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/Resiog/blob/main/README.en.md">English</a> &nbsp; / &nbsp; <a href="https://github.com/Resiog/Resiog/blob/main/README.ja.md">日本語</a></p>
 
 Empecé en el mundo del Derecho. Cada vez que probaba una app que me sorprendía, me preguntaba **«¿Cómo funcionará esto por dentro?»** Un día empecé a programar para averiguarlo.
 

@@ -1,6 +1,6 @@
 ![Sergio Medina · Android and games](./assets/horizonte.svg)
 
-<p align="right"><a href="https://github.com/Resiog">Español</a> &nbsp; / &nbsp; <strong>English</strong></p>
+<p align="right"><a href="https://github.com/Resiog">Español</a> &nbsp; / &nbsp; <strong>English</strong> &nbsp; / &nbsp; <a href="https://github.com/Resiog/Resiog/blob/main/README.ja.md">日本語</a></p>
 
 I started out in law. Whenever an app surprised me, I’d wonder **“How does that work under the hood?”** One day I started coding to find out.
 

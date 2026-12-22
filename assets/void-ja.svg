@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" xml:lang="ja" role="img" aria-labelledby="v">
+<title id="v">VOID · 開発中</title>
+<defs>
+ <clipPath id="frame"><rect width="1000" height="220" rx="24"/></clipPath>
+ <radialGradient id="halo">
+  <stop stop-color="#fff"/><stop offset=".1" stop-color="#f6f7ff" stop-opacity=".87"/>
+  <stop offset=".27" stop-color="#c6cafe" stop-opacity=".4"/><stop offset=".59" stop-color="#9097f7" stop-opacity=".14"/>
+  <stop offset="1" stop-color="#7a81d5" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="deep"><stop stop-color="#1b1b33"/><stop offset="1" stop-color="#050508" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+ .finger {transform:translate(706px,109px)}
+ .noise,.flash {opacity:0}
+ .warn {opacity:.55}
+@media (prefers-reduced-motion:no-preference) {
+ .finger {animation:move 8s linear infinite}
+ .noise {animation:rattle 8s steps(2) infinite}
+ .warn {animation:warning 8s ease-in-out infinite}
+ .flash {animation:win 8s ease-out infinite}
+ .echo {animation:win 8s .22s ease-out infinite}
+ .star {animation:star 8s ease-in-out infinite}
+}
+@keyframes move {
+ 0%,6%{transform:translate(487px,164px);opacity:0}
+ 11%{transform:translate(487px,164px);opacity:1}
+ 24%{transform:translate(570px,164px)}
+ 29%{transform:translate(592px,153px)}
+ 40%{transform:translate(612px,70px)}
+ 44%{transform:translate(635px,57px)}
+ 49%{transform:translate(660px,64px)}
+ 56%{transform:translate(706px,109px)}
+ 63%{transform:translate(749px,148px)}
+ 67%{transform:translate(770px,150px)}
+ 71%{transform:translate(794px,134px)}
+ 81%{transform:translate(836px,60px)}
+ 84%{transform:translate(854px,56px)}
+ 91%{transform:translate(930px,56px);opacity:1}
+ 97%,100%{transform:translate(930px,56px);opacity:0}
+}
+@keyframes rattle {
+ 0%,35%,47%,60%,73%,100%{opacity:0;transform:translateX(0)}
+ 38%,62%{opacity:.34;transform:translateX(-4px)}
+ 41%,65%{opacity:.74;transform:translateX(5px)}
+ 43%,68%{opacity:.16;transform:translateX(-2px)}
+ 45%,70%{opacity:.39;transform:translateX(1px)}
+}
+@keyframes warning {0%,33%,50%,57%,77%,100%{opacity:0} 41%,66%{opacity:.88}}
+@keyframes win {0%,90%{opacity:0;transform:scale(.1)} 91%{opacity:.96;transform:scale(.16)} 100%{opacity:0;transform:scale(1.55)}}
+@keyframes star {0%,100%{opacity:.55} 42%{opacity:.95} 68%{opacity:.22}}
+</style>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="220" fill="#040406"/>
+ <ellipse cx="693" cy="110" rx="358" ry="202" fill="url(#deep)" opacity=".73"/>
+ <g fill="#dddfff" class="star">
+ <circle cx="389" cy="8" r="1.5" opacity="0.12"/><circle cx="526" cy="67" r="1" opacity="0.24"/><circle cx="663" cy="126" r="1" opacity="0.36"/><circle cx="800" cy="185" r="1" opacity="0.48"/><circle cx="937" cy="42" r="1.5" opacity="0.6"/><circle cx="469" cy="101" r="1" opacity="0.12"/><circle cx="606" cy="160" r="1" opacity="0.24"/><circle cx="743" cy="17" r="1" opacity="0.36"/><circle cx="880" cy="76" r="1.5" opacity="0.48"/><circle cx="412" cy="135" r="1" opacity="0.6"/><circle cx="549" cy="194" r="1" opacity="0.12"/><circle cx="686" cy="51" r="1" opacity="0.24"/><circle cx="823" cy="110" r="1.5" opacity="0.36"/><circle cx="960" cy="169" r="1" opacity="0.48"/><circle cx="492" cy="26" r="1" opacity="0.6"/><circle cx="629" cy="85" r="1" opacity="0.12"/><circle cx="766" cy="144" r="1.5" opacity="0.24"/><circle cx="903" cy="203" r="1" opacity="0.36"/><circle cx="435" cy="60" r="1" opacity="0.48"/><circle cx="572" cy="119" r="1" opacity="0.6"/><circle cx="709" cy="178" r="1.5" opacity="0.12"/><circle cx="846" cy="35" r="1" opacity="0.24"/><circle cx="983" cy="94" r="1" opacity="0.36"/><circle cx="515" cy="153" r="1" opacity="0.48"/><circle cx="652" cy="10" r="1.5" opacity="0.6"/><circle cx="789" cy="69" r="1" opacity="0.12"/><circle cx="926" cy="128" r="1" opacity="0.24"/><circle cx="458" cy="187" r="1" opacity="0.36"/><circle cx="595" cy="44" r="1.5" opacity="0.48"/><circle cx="732" cy="103" r="1" opacity="0.6"/><circle cx="869" cy="162" r="1" opacity="0.12"/><circle cx="401" cy="19" r="1" opacity="0.24"/><circle cx="538" cy="78" r="1.5" opacity="0.36"/><circle cx="675" cy="137" r="1" opacity="0.48"/><circle cx="812" cy="196" r="1" opacity="0.6"/><circle cx="949" cy="53" r="1" opacity="0.12"/><circle cx="481" cy="112" r="1.5" opacity="0.24"/><circle cx="618" cy="171" r="1" opacity="0.36"/><circle cx="755" cy="28" r="1" opacity="0.48"/><circle cx="892" cy="87" r="1" opacity="0.6"/><circle cx="424" cy="146" r="1.5" opacity="0.12"/><circle cx="561" cy="205" r="1" opacity="0.24"/><circle cx="698" cy="62" r="1" opacity="0.36"/><circle cx="835" cy="121" r="1" opacity="0.48"/><circle cx="972" cy="180" r="1.5" opacity="0.6"/><circle cx="504" cy="37" r="1" opacity="0.12"/><circle cx="641" cy="96" r="1" opacity="0.24"/><circle cx="778" cy="155" r="1" opacity="0.36"/>
+ </g>
+ <g transform="translate(930 56)">
+   <g class="flash"><circle r="126" fill="url(#halo)"/><circle r="90" stroke="white" stroke-width="2" fill="none"/></g>
+   <circle class="flash echo" r="67" stroke="#e8ebff" stroke-width="1.6" fill="none"/>
+ </g>
+ <path d="M475 152h24v24h-24zM918 44h24v24h-24z" fill="#fff"/>
+ <g class="finger">
+   <circle r="68" fill="url(#halo)"/><circle r="5" fill="#fff"/>
+   <g class="warn" fill="none" stroke="#f2f3ff" stroke-width="2.7" stroke-linecap="round">
+     <path d="M-18 -14Q-27 0 -18 14M18 -14Q27 0 18 14"/>
+     <path d="M-26 -21Q-40 0 -26 21M26 -21Q40 0 26 21" opacity=".56"/>
+   </g>
+   <path class="noise" fill="#e9eaff" d="M-65 -20h27v2h-27zM-47 -14h12v1h-12zM-28 4h13v2h-13zM19 -8h21v2H19zM41 12h25v2H41zM24 19h27v1H24z"/>
+ </g>
+ <g class="noise" stroke="#ecedff" stroke-width="1.5">
+ <path d="M1000 3h-3M0 3h3" opacity="0.16"/><path d="M1000 56h-14M0 56h14" opacity="0.32"/><path d="M1000 109h-3M0 109h3" opacity="0.48"/><path d="M1000 162h-14M0 162h14" opacity="0.64"/><path d="M1000 215h-3M0 215h3" opacity="0.8"/><path d="M1000 52h-14M0 52h14" opacity="0.16"/><path d="M1000 105h-3M0 105h3" opacity="0.32"/><path d="M1000 158h-14M0 158h14" opacity="0.48"/><path d="M1000 211h-3M0 211h3" opacity="0.64"/><path d="M1000 48h-14M0 48h14" opacity="0.8"/><path d="M1000 101h-3M0 101h3" opacity="0.16"/><path d="M1000 154h-14M0 154h14" opacity="0.32"/><path d="M1000 207h-3M0 207h3" opacity="0.48"/><path d="M1000 44h-14M0 44h14" opacity="0.64"/><path d="M1000 97h-3M0 97h3" opacity="0.8"/><path d="M1000 150h-14M0 150h14" opacity="0.16"/><path d="M1000 203h-3M0 203h3" opacity="0.32"/><path d="M1000 40h-14M0 40h14" opacity="0.48"/><path d="M1000 93h-3M0 93h3" opacity="0.64"/><path d="M1000 146h-14M0 146h14" opacity="0.8"/><path d="M1000 199h-3M0 199h3" opacity="0.16"/><path d="M1000 36h-14M0 36h14" opacity="0.32"/><path d="M1000 89h-3M0 89h3" opacity="0.48"/><path d="M1000 142h-14M0 142h14" opacity="0.64"/><path d="M1000 195h-3M0 195h3" opacity="0.8"/><path d="M1000 32h-14M0 32h14" opacity="0.16"/><path d="M1000 85h-3M0 85h3" opacity="0.32"/><path d="M1000 138h-14M0 138h14" opacity="0.48"/><path d="M1000 191h-3M0 191h3" opacity="0.64"/><path d="M1000 28h-14M0 28h14" opacity="0.8"/><path d="M1000 81h-3M0 81h3" opacity="0.16"/><path d="M1000 134h-14M0 134h14" opacity="0.32"/><path d="M1000 187h-3M0 187h3" opacity="0.48"/><path d="M1000 24h-14M0 24h14" opacity="0.64"/>
+ </g>
+ <g font-family="Segoe UI, Hiragino Sans, Yu Gothic, Meiryo, Noto Sans CJK JP, sans-serif">
+  <text x="58" y="115" font-weight="300" font-size="77" letter-spacing="22" fill="white">VOID</text>
+  <text x="62" y="156" font-size="24" fill="#c6c5dc">開発中</text>
+ </g>
+ <rect x=".75" y=".75" width="998.5" height="218.5" rx="23" stroke="#434259" stroke-width="1.5" fill="none"/>
+</g></svg>
